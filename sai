@@ -1,0 +1,5 @@
+1.	Connect to the Hitachi Rail network from the office or remotely by VPN.
+2.	Once connected to the Hitachi network, press CTRL + ALT + DEL and select 'Change password'.
+3.	Enter your current password, new password, confirm new password and then click Submit.
+4.	Once your password is changed, it is best practice to lock/unlock your PC with the new password to force syncing of locally cached passwords.
+
